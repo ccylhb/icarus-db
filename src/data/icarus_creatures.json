@@ -2015,39 +2015,6 @@
   "icon": ""
  },
  {
-  "title": "Mammoth",
-  "slug": "mammoth",
-  "category": "Creatures",
-  "infobox": "CreatureMulti_infobox",
-  "images": [
-   "CRE_Woolly_Mammoth.png",
-   "ITEM_Mammoth.png",
-   "T_ITEM_Mammoth.png",
-   "CRE_Mammoth.png",
-   "T_Bestiary_Mammoth.png"
-  ],
-  "intro": "A behemoth from prehistory. In the aftermath of failed terraforming, this mammoth variant was released illicitly by a disillusioned geneticist. It found an unexpected home in the newly arctified snowfields of Icarus.",
-  "tameable": "",
-  "behavior": "Neutral",
-  "diet": "Herbavore",
-  "map": "",
-  "atmosphere": "",
-  "biome": "",
-  "levels": [
-   "0",
-   "50",
-   "100",
-   "120"
-  ],
-  "health": [],
-  "damage": [],
-  "speed_run": null,
-  "speed_sprint": null,
-  "resource": "",
-  "origin": "",
-  "icon": "/icons/mammoth.png"
- },
- {
   "title": "Moa",
   "slug": "moa",
   "category": "Creatures",
@@ -3944,7 +3911,7 @@
   "category": "Creatures",
   "infobox": "Creature_infobox",
   "images": [
-   "CRE_Mammoth.png",
+   "T_Bestiary_Mammoth.png",
    "ITEM_Woolly_Mammoth.png",
    "T_ITEM_Woolly_Mammoth.png",
    "CRE_Woolly_Mammoth.png",

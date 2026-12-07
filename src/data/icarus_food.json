@@ -2863,7 +2863,7 @@
    "CRE_Raw_Giant_Steak.png",
    "T_Bestiary_Raw_Giant_Steak.png"
   ],
-  "intro": "Raw Giant Steak can be obtained by Skinning animals with a Knife. Eating Raw Giant Steak will replenish Health there is a possibility of negative Status Effects when doing so. It is better to Cook first before eating. Raw Giant Steak decays at a very fast rate, and this decay can be slowed by storing it in an Ice Box or Refrigerator. When it fully decays it becomes Spoiled Meat.",
+  "intro": "Raw Giant Steak can be obtained by Skinning animals with a Knife. Eating Raw Giant Steak will replenish Health there is a possibility of negative Status Effects when doing so. It is better to Cook first before eating.",
   "itemable_name": "Giant_Steak",
   "flavor": "This should keep you going for a while",
   "description": "A giant steak from the belly of only the largest creatures.",
