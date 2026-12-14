@@ -1834,7 +1834,7 @@
    "CRE_Kiwi.png"
   ],
   "intro": "Kiwis are flightless birds native to New Zealand on Earth. They are characterized by their small size, round body, long beak, and distinctive nocturnal habits. With highly developed senses of smell and touch, they forage for various insects and fruits under the cover of darkness. On Earth, Kiwis play a crucial ecological role as seed dispersers, contributing to the health and diversity of their ecosystems. It was hoped that they would do the same on Icarus after the terraforming failed to spread various plants across the face of the planet. Kiwis were introduced to Icarus to help diversify the",
-  "tameable": "False",
+  "tameable": "Snare",
   "behavior": "Neutral",
   "diet": "Herbivore",
   "map": "Olympus, Styx",
